@@ -1,0 +1,238 @@
+// Enums synchronisés avec le backend API
+
+export enum AdminRole {
+  SUPER_ADMIN = 'SUPER_ADMIN',
+  ADMIN = 'ADMIN',
+  MODERATOR = 'MODERATOR',
+  ANALYST = 'ANALYST',
+}
+
+export enum UserStatus {
+  ACTIVE = 'ACTIVE',
+  SUSPENDED = 'SUSPENDED',
+  BANNED = 'BANNED',
+  DELETED = 'DELETED',
+}
+
+export enum Gender {
+  MALE = 'MALE',
+  FEMALE = 'FEMALE',
+  OTHER = 'OTHER',
+  MULTIPLE = 'MULTIPLE',
+}
+
+export enum InterestedIn {
+  MEN = 'MEN',
+  WOMEN = 'WOMEN',
+  EVERYONE = 'EVERYONE',
+}
+
+export enum Education {
+  HIGH_SCHOOL = 'HIGH_SCHOOL',
+  SOME_COLLEGE = 'SOME_COLLEGE',
+  BACHELORS = 'BACHELORS',
+  MASTERS = 'MASTERS',
+  PHD = 'PHD',
+}
+
+export enum Smoking {
+  YES = 'YES',
+  NO = 'NO',
+  OCCASIONALLY = 'OCCASIONALLY',
+}
+
+export enum Drinking {
+  NEVER = 'NEVER',
+  SOCIALLY = 'SOCIALLY',
+  REGULARLY = 'REGULARLY',
+}
+
+export enum Children {
+  NONE = 'NONE',
+  HAVE_CHILDREN = 'HAVE_CHILDREN',
+  WANT_CHILDREN = 'WANT_CHILDREN',
+  HAVE_AND_WANT_MORE = 'HAVE_AND_WANT_MORE',
+  DONT_WANT = 'DONT_WANT',
+}
+
+export enum PhotoModerationStatus {
+  PENDING = 'PENDING',
+  APPROVED = 'APPROVED',
+  REJECTED = 'REJECTED',
+}
+
+export enum SwipeType {
+  LIKE = 'LIKE',
+  DISLIKE = 'DISLIKE',
+  SUPER_LIKE = 'SUPER_LIKE',
+}
+
+export enum MatchStatus {
+  ACTIVE = 'ACTIVE',
+  UNMATCHED_BY_USER1 = 'UNMATCHED_BY_USER1',
+  UNMATCHED_BY_USER2 = 'UNMATCHED_BY_USER2',
+}
+
+export enum ConversationStatus {
+  ACTIVE = 'ACTIVE',
+  ARCHIVED = 'ARCHIVED',
+  DELETED = 'DELETED',
+}
+
+export enum MessageType {
+  TEXT = 'TEXT',
+  IMAGE = 'IMAGE',
+  GIF = 'GIF',
+}
+
+export enum SubscriptionType {
+  FREE = 'FREE',
+  PREMIUM_BASIC = 'PREMIUM_BASIC',
+  PREMIUM_PLUS = 'PREMIUM_PLUS',
+}
+
+export enum SubscriptionStatus {
+  ACTIVE = 'ACTIVE',
+  CANCELLED = 'CANCELLED',
+  EXPIRED = 'EXPIRED',
+  SUSPENDED = 'SUSPENDED',
+}
+
+export enum SubscriptionPeriod {
+  MONTHLY = 'MONTHLY',
+  QUARTERLY = 'QUARTERLY',
+  BIANNUAL = 'BIANNUAL',
+  ANNUAL = 'ANNUAL',
+}
+
+export enum PaymentProvider {
+  NOTCHPAY = 'NOTCHPAY',
+  PAYPAL = 'PAYPAL',
+  GOOGLE_PLAY = 'GOOGLE_PLAY',
+  APP_STORE = 'APP_STORE',
+}
+
+export enum TransactionType {
+  SUBSCRIPTION = 'SUBSCRIPTION',
+  CREDITS = 'CREDITS',
+  BOOST = 'BOOST',
+  SUPER_LIKES = 'SUPER_LIKES',
+  VISITORS_UNLOCK = 'VISITORS_UNLOCK',
+}
+
+export enum TransactionStatus {
+  PENDING = 'PENDING',
+  COMPLETED = 'COMPLETED',
+  FAILED = 'FAILED',
+  REFUNDED = 'REFUNDED',
+}
+
+export enum CreditType {
+  SUPER_LIKE = 'SUPER_LIKE',
+  BOOST = 'BOOST',
+  PROFILE_VISITORS = 'PROFILE_VISITORS',
+}
+
+export enum CreditSource {
+  PURCHASE = 'PURCHASE',
+  SUBSCRIPTION = 'SUBSCRIPTION',
+  PROMO = 'PROMO',
+  ADMIN_GIFT = 'ADMIN_GIFT',
+}
+
+export enum BoostStatus {
+  ACTIVE = 'ACTIVE',
+  COMPLETED = 'COMPLETED',
+}
+
+export enum ReportType {
+  INAPPROPRIATE_PHOTOS = 'INAPPROPRIATE_PHOTOS',
+  HARASSMENT = 'HARASSMENT',
+  FAKE_PROFILE = 'FAKE_PROFILE',
+  SCAM = 'SCAM',
+  UNDERAGE = 'UNDERAGE',
+  OTHER = 'OTHER',
+}
+
+export enum ReportStatus {
+  PENDING = 'PENDING',
+  REVIEWED = 'REVIEWED',
+  ACTION_TAKEN = 'ACTION_TAKEN',
+  DISMISSED = 'DISMISSED',
+}
+
+export enum ModerationAction {
+  WARNING = 'WARNING',
+  SUSPENSION = 'SUSPENSION',
+  BAN = 'BAN',
+  DELETE_CONTENT = 'DELETE_CONTENT',
+  NONE = 'NONE',
+}
+
+export enum VerificationType {
+  EMAIL = 'EMAIL',
+  PHONE = 'PHONE',
+  PHOTO = 'PHOTO',
+  IDENTITY = 'IDENTITY',
+}
+
+export enum VerificationStatus {
+  PENDING = 'PENDING',
+  APPROVED = 'APPROVED',
+  REJECTED = 'REJECTED',
+}
+
+export enum NotificationType {
+  NEW_MATCH = 'NEW_MATCH',
+  NEW_MESSAGE = 'NEW_MESSAGE',
+  SUPER_LIKE_RECEIVED = 'SUPER_LIKE_RECEIVED',
+  PROFILE_VIEW = 'PROFILE_VIEW',
+  BOOST_STARTED = 'BOOST_STARTED',
+  BOOST_ENDED = 'BOOST_ENDED',
+  SUBSCRIPTION_EXPIRING = 'SUBSCRIPTION_EXPIRING',
+  NEW_PROFILES_AVAILABLE = 'NEW_PROFILES_AVAILABLE',
+  UNREAD_MESSAGES = 'UNREAD_MESSAGES',
+  MODERATION_WARNING = 'MODERATION_WARNING',
+  MODERATION_SUSPENSION = 'MODERATION_SUSPENSION',
+  MODERATION_BAN = 'MODERATION_BAN',
+}
+
+export enum SettingCategory {
+  GENERAL = 'GENERAL',
+  SWIPES = 'SWIPES',
+  PHOTOS = 'PHOTOS',
+  MATCHING = 'MATCHING',
+  MODERATION = 'MODERATION',
+  PAYMENTS = 'PAYMENTS',
+  NOTIFICATIONS = 'NOTIFICATIONS',
+  GEOLOCATION = 'GEOLOCATION',
+}
+
+export enum ActivityType {
+  LOGIN = 'LOGIN',
+  LOGOUT = 'LOGOUT',
+  SWIPE = 'SWIPE',
+  MATCH = 'MATCH',
+  MESSAGE = 'MESSAGE',
+  PROFILE_VIEW = 'PROFILE_VIEW',
+  SUBSCRIPTION_PURCHASE = 'SUBSCRIPTION_PURCHASE',
+  CREDIT_PURCHASE = 'CREDIT_PURCHASE',
+  BOOST_ACTIVATED = 'BOOST_ACTIVATED',
+  PHOTO_UPLOAD = 'PHOTO_UPLOAD',
+  PROFILE_UPDATE = 'PROFILE_UPDATE',
+}
+
+export enum ModerationTargetType {
+  USER = 'USER',
+  PHOTO = 'PHOTO',
+  MESSAGE = 'MESSAGE',
+}
+
+export enum ModerationDecision {
+  APPROVE = 'APPROVE',
+  REJECT = 'REJECT',
+  WARN = 'WARN',
+  SUSPEND = 'SUSPEND',
+  BAN = 'BAN',
+  DELETE = 'DELETE',
+}
